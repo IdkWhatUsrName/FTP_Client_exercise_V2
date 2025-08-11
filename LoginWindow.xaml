@@ -1,0 +1,21 @@
+﻿<Window x:Class="FTP_Client_V2.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FTP_Client_V2"
+        mc:Ignorable="d"
+        Title="LoginWindow" Height="280" Width="465">
+    <Grid Margin="0,-48,10,-6">
+        <ComboBox x:Name="ftp_protocol" HorizontalAlignment="Left" Margin="194,128,0,0" VerticalAlignment="Top" Width="120"/>
+        <Label x:Name="connection_types_label" Content="Protokoll:" HorizontalAlignment="Left" Margin="194,97,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="connection_button" Content="Verbinden" HorizontalAlignment="Left" Margin="42,238,0,0" VerticalAlignment="Top" Width="110" Click="connection_button_Click"/>
+        <Label x:Name="target_label" Content="IP / Hostname" HorizontalAlignment="Left" Margin="38,99,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="username_label" Content="Username" HorizontalAlignment="Left" Margin="42,163,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="label_pw" Content="Password" HorizontalAlignment="Left" Margin="190,163,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="pw_input" HorizontalAlignment="Left" Margin="194,194,0,0" TextWrapping="Wrap" Text="ragnar0k" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="username_input" HorizontalAlignment="Left" Margin="46,194,0,0" TextWrapping="Wrap" Text="test" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="target_input" HorizontalAlignment="Left" Margin="42,130,0,0" TextWrapping="Wrap" Text="127.0.0.1" VerticalAlignment="Top" Width="120"/>
+
+    </Grid>
+</Window>

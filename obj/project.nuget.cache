@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GQMY/j2ud/E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Felix\\source\\repos\\FTP-Client V2\\FTP-Client V2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Felix\\.nuget\\packages\\fluentftp\\53.0.1\\fluentftp.53.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
